@@ -16,10 +16,10 @@
 
 | Project | What it is |
 | --- | --- |
-| 🌦️ [**openmeteoutil**](https://github.com/sofushl/openmeteoutil) | Weather lookups by city, via Open-Meteo + OpenStreetMap |
-| 🧱 [**QuartQuad**](https://github.com/sofushl/QuartQuad) | Tetris for the Linux terminal, in C |
+| 🎄 [**aoc2026**](https://github.com/sofushl/aoc2026) | Advent of Code 2026 solutions |
+| 🕹️ [**QuartQuad**](https://github.com/sofushl/QuartQuad) | Tetris for the Linux terminal, in C |
 | ❄️ [**nixos**](https://github.com/sofushl/nixos) | NixOS + Neovim config for my desktops and server |
-| 💡 [**rgbTriangles**](https://github.com/sofushl/rgbTriangles) | Neopixel triangles, colored over WiFi from a Rust web UI |
+| 🌈 [**rgbTriangles**](https://github.com/sofushl/rgbTriangles) | Neopixel triangles, colored over WiFi from a Rust web UI |
 
 ### My setup
 
