@@ -12,16 +12,16 @@
   I learn by building stuff, usually in whatever language I'm curious about at the moment.
 </p>
 
-## Currently working on
+### Currently working on:
 
-| Project | What it is |
+| Project | Description |
 | --- | --- |
 | 🎄 [**aoc2026**](https://github.com/sofushl/aoc2026) | Advent of Code 2026 solutions |
 | 🕹️ [**QuartQuad**](https://github.com/sofushl/QuartQuad) | Tetris for the Linux terminal, in C |
 | ❄️ [**nixos**](https://github.com/sofushl/nixos) | NixOS + Neovim config for my desktops and server |
 | 🌈 [**rgbTriangles**](https://github.com/sofushl/rgbTriangles) | Neopixel triangles, colored over WiFi from a Rust web UI |
 
-### My setup
+### My tech stack:
 
 <sub>Everything I run is configured in one Nix flake, with a Neovim setup for development: <sub>
 
